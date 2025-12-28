@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vereinsseite</title>
+<style>
+body{font-family:Arial,system-ui;margin:0;background:#0b1220;color:#e9efff}
+header{background:#0b1220;border-bottom:1px solid #223255;padding:14px}
+.wrap{max-width:1000px;margin:auto}
+nav a{color:#9fb0d0;margin-right:12px;text-decoration:none;font-size:16px}
+main{padding:16px}
+section{background:#121b2f;border:1px solid #223255;border-radius:12px;padding:14px;margin-bottom:14px}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<strong id="clubName">Verein</strong>
+<nav>
+<a href="#news">News</a>
+<a href="#training">Training</a>
+<a href="#kontakt">Kontakt</a>
+<a href="/admin">Login</a>
+</nav>
+</div>
+</header>
+<main class="wrap">
+<section><h2>Willkommen</h2><div id="welcome"></div></section>
+<section id="news"><h2>News</h2><div id="newsList"></div></section>
+<section id="training"><h2>Training</h2><div id="trainingList"></div></section>
+<section id="kontakt"><h2>Kontakt</h2><div id="kontaktBox"></div></section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
